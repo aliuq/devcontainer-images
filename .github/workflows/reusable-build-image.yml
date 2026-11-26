@@ -58,6 +58,7 @@ jobs:
               'base': 'base,ubuntu',
               'base-debian': 'debian',
               'base-alpine': 'alpine',
+              'core': 'core',
               'dev': 'dev',
               'me': 'me,aliuq',
             };
