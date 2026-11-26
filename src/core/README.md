@@ -1,6 +1,6 @@
 # core
 
-基于 <https://github.com/aliuq/devcontainer-images/tree/master/src/base> 的 devcontainer 镜像，预装通用开发工具链，不包含 VS Code 定制，作为 [dev](../dev/README.md) 和 [me](../me/README.md) 的基础镜像
+基于 <https://github.com/aliuq/devcontainer-images/tree/master/src/base> 的 devcontainer 镜像，预装通用开发工具链，不包含 VS Code 定制，作为 [dev](../dev/README.md) 的基础镜像，[me](../me/README.md) 则基于 dev 构建
 
 ## Dockerfile
 

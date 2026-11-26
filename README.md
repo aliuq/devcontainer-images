@@ -8,6 +8,7 @@
 ![base](https://shields.nn.hn.cn/docker/image-size/aliuq/devcontainer/base?label=base)
 ![alpine](https://shields.nn.hn.cn/docker/image-size/aliuq/devcontainer/alpine?label=alpine)
 ![debian](https://shields.nn.hn.cn/docker/image-size/aliuq/devcontainer/debian?label=debian)
+![core](https://shields.nn.hn.cn/docker/image-size/aliuq/devcontainer/core?label=core)
 ![dev](https://shields.nn.hn.cn/docker/image-size/aliuq/devcontainer/dev?label=dev)
 ![me](https://shields.nn.hn.cn/docker/image-size/aliuq/devcontainer/me?label=me)
 
@@ -30,7 +31,7 @@ docker run -it --rm ghcr.io/aliuq/devcontainer:base /bin/zsh
 
 ## Quick start
 
-Create `./devcontainer/devcontainer.json` file in your workspace root with the following content:
+Create `.devcontainer/devcontainer.json` file in your workspace root with the following content:
 
 ```json
 {
@@ -56,8 +57,17 @@ docker run -it --rm base:local /bin/zsh
 - `devcontainer:base` — Ubuntu-based image
 - `devcontainer:alpine` — Alpine image
 - `devcontainer:debian` — Debian image
-- `devcontainer:dev` — development image
-- `devcontainer:me` — personal image
+- `devcontainer:core` — shared toolchain layer on `base` (features, no VS Code customizations)
+- `devcontainer:dev` — development image on `core`, with VS Code customizations
+- `devcontainer:me` — personal image on `dev`
+
+Image dependency chain:
+
+```text
+base ──> core ──> dev ──> me
+```
+
+`base-debian` and `base-alpine` are standalone variants. Build in dependency order, since each image pulls its parent from the registry.
 
 ---
 
