@@ -3,20 +3,6 @@
     "dockerfile": "./Dockerfile",
     "context": "."
   },
-  "features": {
-    "ghcr.io/aliuq/devcontainer-features/common:0": {
-      "installStarship": "true",
-      "installHttpie": "true",
-      "installYazi": "true",
-      "pnpmCompletion": "true",
-      "misePackages": "shfmt jq rg node@lts bun yarn@1 pnpm uv neovim lazydocker",
-      "zshPlugins": "docker docker-compose bun uv gh -starship"
-    },
-    "ghcr.io/devcontainers/features/python:1": {},
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
-    "ghcr.io/devcontainers/features/github-cli:1": {},
-    "ghcr.io/devcontainers/features/sshd:1": {}
-  },
   "customizations": {
     "vscode": {
       "extensions": [
